@@ -34,12 +34,12 @@ SpriteKit是一个功能强大的基于2D精灵的框架，提供了很多许多
 
 ### 音符节点Quaver类
 游戏人物节点，场景中的核心节点，类中定义了节点的物理信息：跑，跳等动作。
-###平台工厂类PlatformFactory类
+### 平台工厂类PlatformFactory类
 
-###游戏主体框架GameScene类
+### 游戏主体框架GameScene类
 是游戏框架内容的集中，集成了关卡设置，关卡生成，人物操作，逻辑运算等游戏主要功能。
 
-###UI相关：GameViewController，SoundStageViewController，TouchViewController， TouchStageViewController， ModeViewController， MenuViewController等。
+### UI相关：GameViewController，SoundStageViewController，TouchViewController， TouchStageViewController， ModeViewController， MenuViewController等。
 
 
 
